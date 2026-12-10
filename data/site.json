@@ -9,15 +9,31 @@
   "champion": {
     "fighter": "violet",
     "since": "Match 3",
-    "note": "Crowned in Match 3 — 4-Ball Ring Escape"
+    "note": "Crowned in Match 3, defended in Match 4 — 4-Ball Block Breaker"
   },
   "fighters": [
     { "id": "blue", "name": "BLUE", "color": "#00e5ff", "wins": 2, "days": [1, 2] },
-    { "id": "violet", "name": "VIOLET", "color": "#b388ff", "wins": 1, "days": [3] },
+    { "id": "violet", "name": "VIOLET", "color": "#b388ff", "wins": 2, "days": [3, 4] },
     { "id": "gold", "name": "GOLD", "color": "#ffd600", "wins": 0, "days": [] },
     { "id": "mint", "name": "MINT", "color": "#00ffa3", "wins": 0, "days": [] }
   ],
   "matches": [
+    {
+      "id": 4,
+      "day": 4,
+      "date": "2026-12-10",
+      "title": "4-Ball Block Breaker",
+      "winner": "violet",
+      "result": "16.22s",
+      "badges": ["Champion defended", "Photo finish"],
+      "note": "Eight layers of breakable blocks — Violet holds off Gold by 44px at the finish line.",
+      "thumb": "assets/img/thumbs/day4.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/ytW6vOEjMeQ",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7717599888015379764",
+        "instagram": null
+      }
+    },
     {
       "id": 3,
       "day": 3,
