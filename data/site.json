@@ -1,0 +1,75 @@
+{
+  "site": {
+    "name": "Pickle Physics",
+    "url": "https://pickle.tkit.fyi/",
+    "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
+    "publishTimeJst": "18:00",
+    "updated": "2026-12-10"
+  },
+  "champion": {
+    "fighter": "violet",
+    "since": "Match 3",
+    "note": "Crowned in Match 3 — 4-Ball Ring Escape"
+  },
+  "fighters": [
+    { "id": "blue", "name": "BLUE", "color": "#00e5ff", "wins": 2, "days": [1, 2] },
+    { "id": "violet", "name": "VIOLET", "color": "#b388ff", "wins": 1, "days": [3] },
+    { "id": "gold", "name": "GOLD", "color": "#ffd600", "wins": 0, "days": [] },
+    { "id": "mint", "name": "MINT", "color": "#00ffa3", "wins": 0, "days": [] }
+  ],
+  "matches": [
+    {
+      "id": 3,
+      "day": 3,
+      "date": "2026-12-09",
+      "title": "4-Ball Ring Escape",
+      "winner": "violet",
+      "result": "15.60s",
+      "badges": ["New champion"],
+      "note": "Four balls, shrinking rings — first one out takes the crown.",
+      "thumb": "assets/img/thumbs/day3.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/QF3ZeTLdrJw",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7717278358425373958",
+        "instagram": "https://www.instagram.com/reel/DgulNWWukLc/"
+      }
+    },
+    {
+      "id": 2,
+      "day": 2,
+      "date": "2026-12-08",
+      "title": "4-Color Territory Battle",
+      "winner": "blue",
+      "result": null,
+      "badges": ["Champion defended"],
+      "note": "The first four-color match of the season.",
+      "thumb": "assets/img/thumbs/day2.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/vHAOMLkcpv8",
+        "tiktok": null,
+        "instagram": null
+      }
+    },
+    {
+      "id": 1,
+      "day": 1,
+      "date": "2026-12-08",
+      "title": "2-Lane Color Race",
+      "winner": "blue",
+      "result": null,
+      "badges": ["Season opener"],
+      "note": "Two lanes, one winner — where the season started.",
+      "thumb": "assets/img/thumbs/day1.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/WnORGbWrCqI",
+        "tiktok": null,
+        "instagram": null
+      }
+    }
+  ],
+  "channels": {
+    "youtube": "https://www.youtube.com/@pickle-physics",
+    "tiktok": "https://www.tiktok.com/@picklephysics",
+    "instagram": "https://www.instagram.com/picklephysics/"
+  }
+}

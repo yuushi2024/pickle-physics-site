@@ -1,0 +1,5 @@
+# robots.txt — Pickle Physics
+User-agent: *
+Allow: /
+
+Sitemap: https://pickle.tkit.fyi/sitemap.xml

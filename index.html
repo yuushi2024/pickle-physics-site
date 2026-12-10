@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickle Physics — Daily Physics Simulation Battles</title>
+<meta name="description" content="Pickle Physics is a daily short-form physics experiment series. Four neon spheres drop into a new arena every day at 18:00 JST — real rigid-body physics decides the champion. Match archive, standings, and rules.">
+<link rel="canonical" href="https://pickle.tkit.fyi/">
+<meta name="theme-color" content="#070913">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pickle Physics">
+<meta name="keywords" content="pickle physics, physics simulation, satisfying, color battle, territory battle, shorts, physics shorts">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pickle Physics">
+<meta property="og:title" content="Pickle Physics — Daily Physics Simulation Battles">
+<meta property="og:description" content="Four neon spheres. One arena. A new physics match drops every day at 18:00 JST. Meet the champion, watch every match, follow the season.">
+<meta property="og:url" content="https://pickle.tkit.fyi/">
+<meta property="og:image" content="https://pickle.tkit.fyi/assets/img/og-pickle-physics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pickle Physics — neon spheres in a dark physics arena">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pickle Physics — Daily Physics Simulation Battles">
+<meta name="twitter:description" content="Four neon spheres. One arena. A new physics match drops every day at 18:00 JST.">
+<meta name="twitter:image" content="https://pickle.tkit.fyi/assets/img/og-pickle-physics.png">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=b77179e3">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pickle.tkit.fyi/#website",
+      "url": "https://pickle.tkit.fyi/",
+      "name": "Pickle Physics",
+      "description": "Daily short-form physics simulation battles. Four neon spheres, one arena, a new match every day at 18:00 JST.",
+      "inLanguage": [
+        "en",
+        "ja"
+      ],
+      "publisher": {
+        "@id": "https://pickle.tkit.fyi/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pickle.tkit.fyi/#organization",
+      "name": "Pickle Physics",
+      "url": "https://pickle.tkit.fyi/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pickle.tkit.fyi/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://www.youtube.com/@pickle-physics",
+        "https://www.tiktok.com/@picklephysics",
+        "https://www.instagram.com/picklephysics/"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Pickle Physics match archive",
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Match 03 — 4-Ball Ring Escape",
+            "url": "https://youtube.com/shorts/QF3ZeTLdrJw",
+            "datePublished": "2026-12-09"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Match 02 — 4-Color Territory Battle",
+            "url": "https://youtube.com/shorts/vHAOMLkcpv8",
+            "datePublished": "2026-12-08"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Match 01 — 2-Lane Color Race",
+            "url": "https://youtube.com/shorts/WnORGbWrCqI",
+            "datePublished": "2026-12-08"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="bg__grid"></div>
+  <div class="bg__glow bg__glow--cyan"></div>
+  <div class="bg__glow bg__glow--violet"></div>
+  <div class="bg__scan"></div>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="/" aria-label="Pickle Physics home">
+    <img class="brand__mark" src="/assets/img/icon-192.png" width="36" height="36" alt="">
+    <span class="brand__word">PICKLE<span>PHYSICS</span></span>
+  </a>
+  <nav class="topbar__nav" aria-label="Sections">
+    <a href="#standings">Standings</a>
+    <a href="#matches">Matches</a>
+    <a href="#fighters">Fighters</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="btn btn--sm btn--follow" href="https://www.youtube.com/@pickle-physics" target="_blank" rel="noopener">
+    <svg class="ico" aria-hidden="true"><use href="#i-yt"></use></svg>Subscribe
+  </a>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="hero__arena" id="arena" aria-hidden="true"></canvas>
+    <div class="hero__inner">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Daily physics simulation battles · 18:00 JST</p>
+      <h1 class="wordmark" id="hero-title">PICKLE<span class="wordmark__b">PHYSICS</span></h1>
+      <p class="lede">Four neon spheres. One arena. No scripts — real rigid-body physics decides who takes the crown, and the champion has to survive the next drop.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://youtube.com/shorts/QF3ZeTLdrJw" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-play"></use></svg>Watch Match 3
+        </a>
+        <a class="btn btn--ghost" href="#matches">Match archive</a>
+      </div>
+      <dl class="hero__stats">
+        <div><dt>Matches</dt><dd>3</dd></div>
+        <div><dt>Champion</dt><dd class="is-violet">👑 VIOLET</dd></div>
+        <div><dt>Next drop</dt><dd id="countdown" data-schedule="18:00">—</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track"><span aria-hidden="true"><span>Match 03 · VIOLET wins in 15.60s</span><span>👑 Champion · VIOLET</span><span>New match daily · 18:00 JST</span><span>BLUE · 2 wins</span><span>VIOLET · 1 win</span><span>Predictions in the comments</span><span>Vertical · physics only · no cuts</span></span><span aria-hidden="true"><span>Match 03 · VIOLET wins in 15.60s</span><span>👑 Champion · VIOLET</span><span>New match daily · 18:00 JST</span><span>BLUE · 2 wins</span><span>VIOLET · 1 win</span><span>Predictions in the comments</span><span>Vertical · physics only · no cuts</span></span></div>
+  </div>
+
+  <!-- STANDINGS -->
+  <section class="section" id="standings" aria-labelledby="standings-title">
+    <div class="section__head">
+      <p class="kicker">01 — The board</p>
+      <h2 class="section__title" id="standings-title">Season Standings</h2>
+      <p class="section__sub">Every match crowns one color. Win counts decide who holds the arena.</p>
+    </div>
+
+    <div class="board">
+      <article class="champion" aria-label="Current champion">
+        <p class="champion__label">👑 Reigning champion</p>
+        <p class="champion__name">VIOLET</p>
+        <p class="champion__note">Crowned in Match 3 — 4-Ball Ring Escape</p>
+        <ul class="champion__facts">
+          <li><span>1</span>win</li>
+          <li><span>Match 3</span>crowned</li>
+        </ul>
+      </article>
+
+      <div class="standings" role="table" aria-label="Wins by fighter">
+                <div class="row" role="row" style="--c:#00e5ff">
+          <span class="row__dot" aria-hidden="true"></span>
+          <span class="row__id"><span class="row__name" role="cell">BLUE</span><span class="row__days">Day 1 · Day 2</span></span>
+          <span class="row__bar" aria-hidden="true"><i style="--w:100%"></i></span>
+          <span class="row__score" role="cell">2<span> wins</span></span>
+        </div>
+        <div class="row" role="row" style="--c:#b388ff">
+          <span class="row__dot" aria-hidden="true"></span>
+          <span class="row__id"><span class="row__name" role="cell">VIOLET<span class="row__crown" aria-label="current champion">👑</span></span><span class="row__days">Day 3</span></span>
+          <span class="row__bar" aria-hidden="true"><i style="--w:50%"></i></span>
+          <span class="row__score" role="cell">1<span> win</span></span>
+        </div>
+        <div class="row" role="row" style="--c:#ffd600">
+          <span class="row__dot" aria-hidden="true"></span>
+          <span class="row__id"><span class="row__name" role="cell">GOLD</span><span class="row__days">No wins yet</span></span>
+          <span class="row__bar" aria-hidden="true"><i style="--w:0%"></i></span>
+          <span class="row__score" role="cell">0<span> wins</span></span>
+        </div>
+        <div class="row" role="row" style="--c:#00ffa3">
+          <span class="row__dot" aria-hidden="true"></span>
+          <span class="row__id"><span class="row__name" role="cell">MINT</span><span class="row__days">No wins yet</span></span>
+          <span class="row__bar" aria-hidden="true"><i style="--w:0%"></i></span>
+          <span class="row__score" role="cell">0<span> wins</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATCHES -->
+  <section class="section" id="matches" aria-labelledby="matches-title">
+    <div class="section__head">
+      <p class="kicker">02 — Archive</p>
+      <h2 class="section__title" id="matches-title">Every Match</h2>
+      <p class="section__sub">Newest first. Tap a card to watch it on your platform of choice.</p>
+      <div class="chips" role="group" aria-label="Filter matches by fighter">
+        <button class="chip is-active" data-filter="all" type="button">All</button>
+        <button class="chip" data-filter="blue" type="button">BLUE</button>
+        <button class="chip" data-filter="violet" type="button">VIOLET</button>
+        <button class="chip" data-filter="gold" type="button">GOLD</button>
+        <button class="chip" data-filter="mint" type="button">MINT</button>
+      </div>
+    </div>
+    <div class="matches">
+            <article class="match" id="match-3" data-winner="violet" style="--c:#b388ff">
+        <div class="match__media">
+          <img src="/assets/img/thumbs/day3.jpg" alt="Pickle Physics Match 3 — 4-Ball Ring Escape thumbnail" width="540" height="960" loading="lazy" decoding="async">
+          <span class="match__badge match__badge--crown">Match 03</span>
+          <a class="match__play" href="https://youtube.com/shorts/QF3ZeTLdrJw" target="_blank" rel="noopener" aria-label="Watch Match 3 — 4-Ball Ring Escape">
+            <span><svg aria-hidden="true"><use href="#i-play"></use></svg></span>
+          </a>
+        </div>
+        <div class="match__body">
+          <p class="match__top"><span class="match__day">Day 3</span> · <time datetime="2026-12-09">Dec 9, 2026</time> · Match 03</p>
+          <h3 class="match__title">4-Ball Ring Escape</h3>
+          <p class="match__note">Four balls, shrinking rings — first one out takes the crown.</p>
+          <div class="match__result">
+            <span class="pill">Winner · VIOLET</span> <span class="pill pill--time">15.60s</span> <span class="pill pill--time">👑 New champion</span>
+          </div>
+          <div class="match__links">
+            <a class="platform platform--yt" href="https://youtube.com/shorts/QF3ZeTLdrJw" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-yt"></use></svg>YouTube</a> <a class="platform platform--tt" href="https://www.tiktok.com/@picklephysics/video/7717278358425373958" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"></use></svg>TikTok</a> <a class="platform platform--ig" href="https://www.instagram.com/reel/DgulNWWukLc/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"></use></svg>Instagram</a>
+          </div>
+        </div>
+      </article>
+      <article class="match" id="match-2" data-winner="blue" style="--c:#00e5ff">
+        <div class="match__media">
+          <img src="/assets/img/thumbs/day2.jpg" alt="Pickle Physics Match 2 — 4-Color Territory Battle thumbnail" width="540" height="960" loading="lazy" decoding="async">
+          <span class="match__badge">Match 02</span>
+          <a class="match__play" href="https://youtube.com/shorts/vHAOMLkcpv8" target="_blank" rel="noopener" aria-label="Watch Match 2 — 4-Color Territory Battle">
+            <span><svg aria-hidden="true"><use href="#i-play"></use></svg></span>
+          </a>
+        </div>
+        <div class="match__body">
+          <p class="match__top"><span class="match__day">Day 2</span> · <time datetime="2026-12-08">Dec 8, 2026</time> · Match 02</p>
+          <h3 class="match__title">4-Color Territory Battle</h3>
+          <p class="match__note">The first four-color match of the season.</p>
+          <div class="match__result">
+            <span class="pill">Winner · BLUE</span> <span class="pill pill--time">👑 Champion defended</span>
+          </div>
+          <div class="match__links">
+            <a class="platform platform--yt" href="https://youtube.com/shorts/vHAOMLkcpv8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-yt"></use></svg>YouTube</a>
+          </div>
+        </div>
+      </article>
+      <article class="match" id="match-1" data-winner="blue" style="--c:#00e5ff">
+        <div class="match__media">
+          <img src="/assets/img/thumbs/day1.jpg" alt="Pickle Physics Match 1 — 2-Lane Color Race thumbnail" width="540" height="960" loading="lazy" decoding="async">
+          <span class="match__badge">Match 01</span>
+          <a class="match__play" href="https://youtube.com/shorts/WnORGbWrCqI" target="_blank" rel="noopener" aria-label="Watch Match 1 — 2-Lane Color Race">
+            <span><svg aria-hidden="true"><use href="#i-play"></use></svg></span>
+          </a>
+        </div>
+        <div class="match__body">
+          <p class="match__top"><span class="match__day">Day 1</span> · <time datetime="2026-12-08">Dec 8, 2026</time> · Match 01</p>
+          <h3 class="match__title">2-Lane Color Race</h3>
+          <p class="match__note">Two lanes, one winner — where the season started.</p>
+          <div class="match__result">
+            <span class="pill">Winner · BLUE</span> <span class="pill pill--time">Season opener</span>
+          </div>
+          <div class="match__links">
+            <a class="platform platform--yt" href="https://youtube.com/shorts/WnORGbWrCqI" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-yt"></use></svg>YouTube</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="matches__empty" id="matches-empty" hidden>No wins for this color yet — every new arena is another chance.</p>
+  </section>
+
+  <!-- FIGHTERS -->
+  <section class="section" id="fighters" aria-labelledby="fighters-title">
+    <div class="section__head">
+      <p class="kicker">03 — The roster</p>
+      <h2 class="section__title" id="fighters-title">Meet the Fighters</h2>
+      <p class="section__sub">Four colors, identical physics. Mass, bounce and luck do the rest.</p>
+    </div>
+    <div class="fighters">
+            <article class="fighter" style="--c:#00e5ff">
+        <span class="fighter__orb" aria-hidden="true"></span>
+        <h3 class="fighter__name">BLUE</h3>
+        <div class="fighter__stats">
+          <span><b>2</b>Wins</span>
+          <span><b>Day 1, Day 2</b>Won on</span>
+        </div>
+        <span class="fighter__tag">Former champion</span>
+      </article>
+      <article class="fighter" style="--c:#b388ff">
+        <span class="fighter__orb" aria-hidden="true"></span>
+        <h3 class="fighter__name">VIOLET</h3>
+        <div class="fighter__stats">
+          <span><b>1</b>Wins</span>
+          <span><b>Day 3</b>Won on</span>
+        </div>
+        <span class="fighter__tag">👑 Champion</span>
+      </article>
+      <article class="fighter" style="--c:#ffd600">
+        <span class="fighter__orb" aria-hidden="true"></span>
+        <h3 class="fighter__name">GOLD</h3>
+        <div class="fighter__stats">
+          <span><b>0</b>Wins</span>
+          <span><b>—</b>Won on</span>
+        </div>
+        <span class="fighter__tag">Waiting for a win</span>
+      </article>
+      <article class="fighter" style="--c:#00ffa3">
+        <span class="fighter__orb" aria-hidden="true"></span>
+        <h3 class="fighter__name">MINT</h3>
+        <div class="fighter__stats">
+          <span><b>0</b>Wins</span>
+          <span><b>—</b>Won on</span>
+        </div>
+        <span class="fighter__tag">Waiting for a win</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section--about" id="about" aria-labelledby="about-title">
+    <div class="section__head">
+      <p class="kicker">04 — The lab</p>
+      <h2 class="section__title" id="about-title">What is Pickle Physics?</h2>
+    </div>
+    <div class="about">
+      <div class="about__text">
+        <p>Pickle Physics is a daily short-form experiment: drop colored spheres into a fresh arena and let a rigid-body simulation decide the winner. Lanes, territories, shrinking rings — the arena changes, the physics stays honest.</p>
+        <p>One match drops <strong>every day at 18:00 JST</strong>, vertical and under 20 seconds. The winner takes the crown; the next match is the defense. Follow on YouTube, TikTok or Instagram to catch every drop.</p>
+        <p class="about__jp" lang="ja">4色の球が毎回ちがうアリーナに投入され、物理シミュレーションが勝者を決める毎日18:00公開のショート動画シリーズ。勝った色がチャンピオンになり、翌日は防衛戦に挑みます。</p>
+      </div>
+      <aside class="lab-card" aria-label="Broadcast details">
+        <p class="lab-card__label">Broadcast</p>
+        <dl>
+          <div><dt>New match</dt><dd>Daily · 18:00 JST</dd></div>
+          <div><dt>Format</dt><dd>Vertical short · physics sim</dd></div>
+          <div><dt>Roster</dt><dd>BLUE · VIOLET · GOLD · MINT</dd></div>
+          <div><dt>Rounds</dt><dd>3 so far</dd></div>
+        </dl>
+        <p class="lab-card__hint">Predictions are open in the comments of every new match.</p>
+      </aside>
+    </div>
+
+    <div class="follow">
+      <a class="follow__link follow__link--yt" href="https://www.youtube.com/@pickle-physics" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#i-yt"></use></svg><span>YouTube</span><small>@pickle-physics</small>
+      </a>
+      <a class="follow__link follow__link--tt" href="https://www.tiktok.com/@picklephysics" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#i-tiktok"></use></svg><span>TikTok</span><small>@picklephysics</small>
+      </a>
+      <a class="follow__link follow__link--ig" href="https://www.instagram.com/picklephysics/" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#i-ig"></use></svg><span>Instagram</span><small>@picklephysics</small>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="/assets/img/icon-192.png" width="28" height="28" alt="" loading="lazy">
+      <span>PICKLE PHYSICS</span>
+    </div>
+    <p class="footer__line">Physics simulation shorts, one match a day. Rendered, not staged.</p>
+    <p class="footer__meta">© <span id="year">2026</span> Pickle Physics · Updated Dec 10, 2026</p>
+  </div>
+</footer>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8a5.2 5.2 0 0 1-1.3-3.4h-3.4v12.1a2.6 2.6 0 1 1-1.9-2.5V8.5a6 6 0 1 0 5.3 5.9V9.3a8.6 8.6 0 0 0 4.4 1.2V7.1a5.2 5.2 0 0 1-3.1-1.3Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9a3.8 3.8 0 0 1-.9-1.4c-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.1.3-.2.7-.3 1.8-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.6.5 1.1.7.3.1.7.2 1.8.3 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.1-.3.2-.7.3-1.8.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.5-.3-1.8-.2-.5-.4-.8-.7-1.1a2 2 0 0 0-1.1-.7c-.3-.1-.7-.2-1.8-.3-1.3-.1-1.7-.1-4.8-.1Zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm6.2-2a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.1v13.8c0 .8.9 1.3 1.6.9l10.4-6.9c.6-.4.6-1.4 0-1.8L9.6 4.2C8.9 3.8 8 4.3 8 5.1Z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path fill="currentColor" d="M3 18h18l-1.4-9-4.3 3.2L12 6l-3.3 6.2L4.4 9 3 18Z"/></symbol>
+</svg>
+
+<script src="/assets/js/app.js?v=b77179e3" defer></script>
+</body>
+</html>
