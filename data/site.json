@@ -4,20 +4,70 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "champion": {
     "fighter": "violet",
     "since": "Match 3",
-    "note": "Crowned in Match 3, defended in Match 4 — 4-Ball Block Breaker"
+    "note": "Three straight: crowned in Match 3, defended in Match 4 and Match 5 — Gravity Flip Duel"
   },
   "fighters": [
-    { "id": "blue", "name": "BLUE", "color": "#00e5ff", "wins": 2, "days": [1, 2] },
-    { "id": "violet", "name": "VIOLET", "color": "#b388ff", "wins": 2, "days": [3, 4] },
-    { "id": "gold", "name": "GOLD", "color": "#ffd600", "wins": 0, "days": [] },
-    { "id": "mint", "name": "MINT", "color": "#00ffa3", "wins": 0, "days": [] }
+    {
+      "id": "blue",
+      "name": "BLUE",
+      "color": "#00e5ff",
+      "wins": 2,
+      "days": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "violet",
+      "name": "VIOLET",
+      "color": "#b388ff",
+      "wins": 3,
+      "days": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "GOLD",
+      "color": "#ffd600",
+      "wins": 0,
+      "days": []
+    },
+    {
+      "id": "mint",
+      "name": "MINT",
+      "color": "#00ffa3",
+      "wins": 0,
+      "days": []
+    }
   ],
   "matches": [
+    {
+      "id": 5,
+      "day": 5,
+      "date": "2026-12-11",
+      "title": "4-Ball Gravity Flip Duel",
+      "winner": "violet",
+      "result": "13.02s",
+      "badges": [
+        "3-peat",
+        "Close call"
+      ],
+      "note": "Gravity reverses nine times and yanks the whole pack upward — Violet slips past Cyan at the goal line.",
+      "thumb": "assets/img/thumbs/day5.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/nGmHP5-WGRk",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7717958845951118613",
+        "instagram": null
+      }
+    },
     {
       "id": 4,
       "day": 4,
@@ -25,7 +75,10 @@
       "title": "4-Ball Block Breaker",
       "winner": "violet",
       "result": "16.22s",
-      "badges": ["Champion defended", "Photo finish"],
+      "badges": [
+        "Champion defended",
+        "Photo finish"
+      ],
       "note": "Eight layers of breakable blocks — Violet holds off Gold by 44px at the finish line.",
       "thumb": "assets/img/thumbs/day4.jpg",
       "links": {
@@ -41,7 +94,9 @@
       "title": "4-Ball Ring Escape",
       "winner": "violet",
       "result": "15.60s",
-      "badges": ["New champion"],
+      "badges": [
+        "New champion"
+      ],
       "note": "Four balls, shrinking rings — first one out takes the crown.",
       "thumb": "assets/img/thumbs/day3.jpg",
       "links": {
@@ -57,7 +112,9 @@
       "title": "4-Color Territory Battle",
       "winner": "blue",
       "result": null,
-      "badges": ["Champion defended"],
+      "badges": [
+        "Champion defended"
+      ],
       "note": "The first four-color match of the season.",
       "thumb": "assets/img/thumbs/day2.jpg",
       "links": {
@@ -73,7 +130,9 @@
       "title": "2-Lane Color Race",
       "winner": "blue",
       "result": null,
-      "badges": ["Season opener"],
+      "badges": [
+        "Season opener"
+      ],
       "note": "Two lanes, one winner — where the season started.",
       "thumb": "assets/img/thumbs/day1.jpg",
       "links": {
