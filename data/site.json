@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   "champion": {
-    "fighter": "violet",
-    "since": "Match 3",
-    "note": "Three straight: crowned in Match 3, defended in Match 4 and Match 5 — Gravity Flip Duel"
+    "fighter": "gold",
+    "since": "Match 6",
+    "note": "Photo finish in Match 6 — Magnet Chaos: Gold ends Violet's 3-peat at 11.85s"
   },
   "fighters": [
     {
@@ -37,8 +37,10 @@
       "id": "gold",
       "name": "GOLD",
       "color": "#ffd600",
-      "wins": 0,
-      "days": []
+      "wins": 1,
+      "days": [
+        6
+      ]
     },
     {
       "id": "mint",
@@ -49,6 +51,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 6,
+      "day": 6,
+      "date": "2026-12-12",
+      "title": "4-Ball Magnet Chaos",
+      "winner": "gold",
+      "result": "11.85s",
+      "badges": [
+        "Photo finish",
+        "New champion"
+      ],
+      "note": "Three pulsing magnetic cores flip between PULL and BLAST — Gold edges past Violet in a photo finish at 11.85s.",
+      "thumb": "assets/img/thumbs/day6.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/qW9zuutOPKg",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7718343699054218516",
+        "instagram": null
+      }
+    },
     {
       "id": 5,
       "day": 5,
