@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "champion": {
-    "fighter": "gold",
-    "since": "Match 6",
-    "note": "Photo finish in Match 6 — Magnet Chaos: Gold ends Violet's 3-peat at 11.85s"
+    "fighter": "violet",
+    "since": "Match 7",
+    "note": "Close call in Match 7 — Portal Warp Race: Violet reclaims the crown at 12.58s"
   },
   "fighters": [
     {
@@ -26,11 +26,12 @@
       "id": "violet",
       "name": "VIOLET",
       "color": "#b388ff",
-      "wins": 3,
+      "wins": 4,
       "days": [
         3,
         4,
-        5
+        5,
+        7
       ]
     },
     {
@@ -51,6 +52,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 7,
+      "day": 7,
+      "date": "2026-12-13",
+      "title": "4-Ball Portal Warp Race",
+      "winner": "violet",
+      "result": "12.58s",
+      "badges": [
+        "Close call",
+        "Reclaim"
+      ],
+      "note": "Two pairs of warp portals and angled shelves flip the lead 13 times — Violet overtakes Cyan for a 12.58s win.",
+      "thumb": "assets/img/thumbs/day7.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/MFr4kUp3PS4",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7718713462322433301",
+        "instagram": null
+      }
+    },
     {
       "id": 6,
       "day": 6,
