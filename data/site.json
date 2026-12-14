@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "champion": {
-    "fighter": "violet",
-    "since": "Match 7",
-    "note": "Close call in Match 7 — Portal Warp Race: Violet reclaims the crown at 12.58s"
+    "fighter": "mint",
+    "since": "Match 8",
+    "note": "Photo finish in Match 8 — Pinball Chaos: Mint claims its first crown at 13.38s"
   },
   "fighters": [
     {
@@ -47,11 +47,32 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 0,
-      "days": []
+      "wins": 1,
+      "days": [
+        8
+      ]
     }
   ],
   "matches": [
+    {
+      "id": 8,
+      "day": 8,
+      "date": "2026-12-14",
+      "title": "4-Ball Pinball Chaos",
+      "winner": "mint",
+      "result": "13.38s",
+      "badges": [
+        "Photo finish",
+        "New champion"
+      ],
+      "note": "25 high-rebound bumpers, 6 slats, and 2 spinners flip the lead 11 times — Mint edges past Gold by 0.27s at 13.38s.",
+      "thumb": "assets/img/thumbs/day8.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/P-WkY2bxm38",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7719082736090172693",
+        "instagram": null
+      }
+    },
     {
       "id": 7,
       "day": 7,
