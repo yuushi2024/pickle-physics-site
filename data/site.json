@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "champion": {
     "fighter": "mint",
-    "since": "Match 8",
-    "note": "Photo finish in Match 8 — Pinball Chaos: Mint claims its first crown at 13.38s"
+    "since": "Match 9",
+    "note": "Mint keeps the crown — survived Match 9's Pendulum Gauntlet at 13.99s"
   },
   "fighters": [
     {
@@ -47,13 +47,33 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 1,
+      "wins": 2,
       "days": [
-        8
+        8,
+        9
       ]
     }
   ],
   "matches": [
+    {
+      "id": 9,
+      "day": 9,
+      "date": "2026-12-15",
+      "title": "4-Ball Pendulum Gauntlet",
+      "winner": "mint",
+      "result": "13.99s",
+      "badges": [
+        "Close call",
+        "Champion defended"
+      ],
+      "note": "Eight swinging pendulum hammers and fourteen steel pegs flip the lead 20+ times down the shaft — Mint holds the crown with Gold just 0.56s behind.",
+      "thumb": "assets/img/thumbs/day9.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/t2fSzHzJq7g",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7719465164487003412",
+        "instagram": null
+      }
+    },
     {
       "id": 8,
       "day": 8,
