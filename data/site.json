@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "champion": {
     "fighter": "mint",
-    "since": "Match 9",
-    "note": "Mint keeps the crown — survived Match 9's Pendulum Gauntlet at 13.99s"
+    "since": "Match 10",
+    "note": "Mint 3-peats! Wins Match 10's Domino Rush in 12.33s (+0.28s over Violet)"
   },
   "fighters": [
     {
@@ -47,14 +47,34 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 2,
+      "wins": 3,
       "days": [
         8,
-        9
+        9,
+        10
       ]
     }
   ],
   "matches": [
+    {
+      "id": 10,
+      "day": 10,
+      "date": "2026-12-17",
+      "title": "4-Ball Domino Rush",
+      "winner": "mint",
+      "result": "12.33s",
+      "badges": [
+        "Photo finish",
+        "3-peat"
+      ],
+      "note": "35 staggered dominoes and 5 lead changes down the shaft — Mint outlasts Violet by 0.28s (48px) with 27/35 dominoes toppled.",
+      "thumb": "assets/img/thumbs/day10.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/hLdFrB5k4ec",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7720197580566662420",
+        "instagram": null
+      }
+    },
     {
       "id": 9,
       "day": 9,
