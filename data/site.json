@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "champion": {
-    "fighter": "mint",
-    "since": "Match 10",
-    "note": "Mint 3-peats! Wins Match 10's Domino Rush in 12.33s (+0.28s over Violet)"
+    "fighter": "cyan",
+    "since": "Match 11",
+    "note": "Cyan takes the crown! Wins Match 11's Ice Rink Chaos in 14.00s (+0.16s over Mint)"
   },
   "fighters": [
     {
@@ -53,9 +53,37 @@
         9,
         10
       ]
+    },
+    {
+      "id": "cyan",
+      "name": "CYAN",
+      "color": "#18e0ff",
+      "wins": 1,
+      "days": [
+        11
+      ]
     }
   ],
   "matches": [
+    {
+      "id": 11,
+      "day": 11,
+      "date": "2026-12-18",
+      "title": "4-Ball Ice Rink Chaos",
+      "winner": "cyan",
+      "result": "14.00s",
+      "badges": [
+        "Photo finish",
+        "New champion"
+      ],
+      "note": "8 bumpers, 6 boost pads and 2 sliding gates on low-friction ice — Cyan storms back from 2.8 balls behind to steal the crown from Mint by 0.16s (30px), with 8 lead changes and a 274px max depth spread.",
+      "thumb": "assets/img/thumbs/day11.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/vS0BHiUM7qA",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7720569258262007060",
+        "instagram": null
+      }
+    },
     {
       "id": 10,
       "day": 10,
@@ -86,7 +114,7 @@
         "Close call",
         "Champion defended"
       ],
-      "note": "Eight swinging pendulum hammers and fourteen steel pegs flip the lead 20+ times down the shaft — Mint holds the crown with Gold just 0.56s behind.",
+      "note": "Eight swinging pendulum hammers and fourteen steel pegs flip the lead 20+ times down the shaft — Mint holds the crown with Gold 2.01s behind (196px).",
       "thumb": "assets/img/thumbs/day9.jpg",
       "links": {
         "youtube": "https://youtube.com/shorts/t2fSzHzJq7g",
@@ -143,7 +171,7 @@
         "Photo finish",
         "New champion"
       ],
-      "note": "Three pulsing magnetic cores flip between PULL and BLAST — Gold edges past Violet in a photo finish at 11.85s.",
+      "note": "Three pulsing magnetic cores flip between PULL and BLAST — Gold edges past Mint in a photo finish at 11.85s.",
       "thumb": "assets/img/thumbs/day6.jpg",
       "links": {
         "youtube": "https://youtube.com/shorts/qW9zuutOPKg",
