@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "champion": {
-    "fighter": "cyan",
-    "since": "Match 11",
-    "note": "Cyan takes the crown! Wins Match 11's Ice Rink Chaos in 14.00s (+0.16s over Mint)"
+    "fighter": "violet",
+    "since": "Match 12",
+    "note": "Violet reclaims the crown! Escapes all 4 spinning rings in 13.71s (+74px over Gold, 75 lead changes)"
   },
   "fighters": [
     {
@@ -26,12 +26,13 @@
       "id": "violet",
       "name": "VIOLET",
       "color": "#b388ff",
-      "wins": 4,
+      "wins": 5,
       "days": [
         3,
         4,
         5,
-        7
+        7,
+        12
       ]
     },
     {
@@ -65,6 +66,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 12,
+      "day": 12,
+      "date": "2026-12-19",
+      "title": "4-Ball Vortex Escape",
+      "winner": "violet",
+      "result": "13.71s",
+      "badges": [
+        "New champion",
+        "75 lead changes"
+      ],
+      "note": "Four counter-rotating neon rings trap the arena — Violet breaks out of all 4 rings in 13.71s (+74px over Gold) to dethrone Cyan, with 75 lead changes, 11 ring passes, 34 collisions and 546 wall bounces.",
+      "thumb": "assets/img/thumbs/day12.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/jYPmNfnkPsg",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7720939799275687220",
+        "instagram": null
+      }
+    },
     {
       "id": 11,
       "day": 11,
