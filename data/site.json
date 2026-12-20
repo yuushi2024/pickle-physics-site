@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   "champion": {
-    "fighter": "violet",
-    "since": "Match 12",
-    "note": "Violet reclaims the crown! Escapes all 4 spinning rings in 13.71s (+74px over Gold, 75 lead changes)"
+    "fighter": "cyan",
+    "since": "Match 13",
+    "note": "Cyan upsets Violet! Smashes through 3 crumbling brick walls in 14.73s (+22px over Violet, 9 lead changes)"
   },
   "fighters": [
     {
@@ -59,13 +59,33 @@
       "id": "cyan",
       "name": "CYAN",
       "color": "#18e0ff",
-      "wins": 1,
+      "wins": 2,
       "days": [
-        11
+        11,
+        13
       ]
     }
   ],
   "matches": [
+    {
+      "id": 13,
+      "day": 13,
+      "date": "2026-12-20",
+      "title": "4-Ball Brick Wall Smash",
+      "winner": "cyan",
+      "result": "14.73s",
+      "badges": [
+        "New champion",
+        "Photo finish"
+      ],
+      "note": "Three crumbling brick walls (39 bricks, collapsing at 60% broken) — Cyan surges past reigning champion Violet in 14.73s (+22px) with 9 lead changes, 24 bricks broken, 15 collapsed and 32 collisions.",
+      "thumb": "assets/img/thumbs/day13.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/XEWYy__mJk4",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7721311560680951061",
+        "instagram": null
+      }
+    },
     {
       "id": 12,
       "day": 12,
