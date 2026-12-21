@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "champion": {
-    "fighter": "cyan",
-    "since": "Match 13",
-    "note": "Cyan upsets Violet! Smashes through 3 crumbling brick walls in 14.73s (+22px over Violet, 9 lead changes)"
+    "fighter": "violet",
+    "since": "Match 14",
+    "note": "Violet reclaims the crown! Overtakes Cyan in the final 0.5s for 13.50s (+17.1px, 6 lead changes, 474 blade hits)"
   },
   "fighters": [
     {
@@ -26,13 +26,14 @@
       "id": "violet",
       "name": "VIOLET",
       "color": "#b388ff",
-      "wins": 5,
+      "wins": 6,
       "days": [
         3,
         4,
         5,
         7,
-        12
+        12,
+        14
       ]
     },
     {
@@ -67,6 +68,24 @@
     }
   ],
   "matches": [
+    {
+      "id": 14,
+      "day": 14,
+      "date": "2026-12-21",
+      "title": "Spinning Fan",
+      "winner": "violet",
+      "result": "13.50s",
+      "badges": [
+        "New champion"
+      ],
+      "note": "18 spinning fans guard the shaft — Violet overtakes Cyan in the final 0.5s to reclaim the crown in 13.50s (+17.1px), with 6 lead changes, 474 blade hits, 15 ball collisions and 869.3px max depth spread.",
+      "thumb": "assets/img/thumbs/day14.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/vt_zg2lfJ4c",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7721720005376740629",
+        "instagram": null
+      }
+    },
     {
       "id": 13,
       "day": 13,
