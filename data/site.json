@@ -4,12 +4,12 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   "champion": {
-    "fighter": "violet",
-    "since": "Match 14",
-    "note": "Violet reclaims the crown! Overtakes Cyan in the final 0.5s for 13.50s (+17.1px, 6 lead changes, 474 blade hits)"
+    "fighter": "gold",
+    "since": "Match 15",
+    "note": "Gold upsets Violet! Overtakes Cyan in the final 2s and edges Violet by +15.8px for 13.51s (14 lead changes, 41 beam hits)"
   },
   "fighters": [
     {
@@ -40,9 +40,10 @@
       "id": "gold",
       "name": "GOLD",
       "color": "#ffd600",
-      "wins": 1,
+      "wins": 2,
       "days": [
-        6
+        6,
+        15
       ]
     },
     {
@@ -68,6 +69,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 15,
+      "day": 15,
+      "date": "2026-12-22",
+      "title": "4-Ball Laser Bounce",
+      "winner": "gold",
+      "result": "13.51s",
+      "badges": [
+        "New champion",
+        "Photo finish"
+      ],
+      "note": "Eleven tilted laser gates bounce the balls down a neon shaft — Gold overtakes Cyan in the final 2s and edges Violet by +15.8px in 13.51s, with 14 lead changes and 41 laser beam hits.",
+      "thumb": "assets/img/thumbs/day15.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/SNm8hP60TLM",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7722052529214803220",
+        "instagram": null
+      }
+    },
     {
       "id": 14,
       "day": 14,
