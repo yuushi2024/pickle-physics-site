@@ -60,7 +60,7 @@ If a platform has no link for a match, leave it `null` — the button is skipped
 
 - Everything on the page is rendered into `index.html`, so crawlers and
   no-JavaScript readers still get the full match archive.
-- Colors: BLUE `#00e5ff`, VIOLET `#b388ff`, GOLD `#ffd600`, MINT `#00ffa3`
+- Colors: BLUE `#00e5ff`, VIOLET `#b388ff`, GOLD `#ffd600`, MINT `#00ffa3`, CYAN `#18e0ff`
   on `#070913`.
 - Privacy: the site is published under the channel name **Pickle Physics**
   only. Keep personal details out of this repository.

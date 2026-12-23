@@ -4,12 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-22"
+    "updated": "2026-12-23",
+    "nextDrop": {
+      "match": 17,
+      "date": "2026-12-24",
+      "timeJst": "18:00"
+    }
   },
   "champion": {
-    "fighter": "gold",
-    "since": "Match 15",
-    "note": "Gold upsets Violet! Overtakes Cyan in the final 2s and edges Violet by +15.8px for 13.51s (14 lead changes, 41 beam hits)"
+    "fighter": "cyan",
+    "since": "Match 16",
+    "note": "Cyan upsets Gold! Overtakes the lead in the final 2s and edges Mint by +78.2px for 14.89s (10 lead changes, 100 shelf hits)"
   },
   "fighters": [
     {
@@ -61,14 +66,34 @@
       "id": "cyan",
       "name": "CYAN",
       "color": "#18e0ff",
-      "wins": 2,
+      "wins": 3,
       "days": [
         11,
-        13
+        13,
+        16
       ]
     }
   ],
   "matches": [
+    {
+      "id": 16,
+      "day": 16,
+      "date": "2026-12-23",
+      "title": "4-Ball Tilt Maze",
+      "winner": "cyan",
+      "result": "14.89s",
+      "badges": [
+        "New champion",
+        "Upset Gold"
+      ],
+      "note": "Six hinged tilting shelves on a neon shaft — Cyan overtakes Gold in the final 2s and edges Mint by +78.2px in 14.89s, with 10 lead changes, 100 shelf hits and 47 ball collisions.",
+      "thumb": "assets/img/thumbs/day16.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/YxmK_99ltpE",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7722424259284339988",
+        "instagram": null
+      }
+    },
     {
       "id": 15,
       "day": 15,

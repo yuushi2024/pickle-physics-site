@@ -226,6 +226,8 @@
     var hh = parseInt(parts[0], 10) || 18;
     var mm = parseInt(parts[1], 10) || 0;
     var JST = 9 * 60; // minutes offset from UTC
+    var nextLabel = el.getAttribute("data-next") || "";
+    var prefix = nextLabel ? nextLabel + " · in " : "";
 
     function pad(n) {
       return (n < 10 ? "0" : "") + n;
@@ -247,9 +249,9 @@
       var s = total % 60;
 
       if (h >= 1) {
-        el.textContent = h + "h " + pad(m) + "m";
+        el.textContent = prefix + h + "h " + pad(m) + "m";
       } else {
-        el.textContent = pad(m) + "m " + pad(s) + "s";
+        el.textContent = prefix + pad(m) + "m " + pad(s) + "s";
       }
       el.setAttribute(
         "datetime",

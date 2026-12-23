@@ -18,7 +18,7 @@ import hashlib
 import html
 import json
 import pathlib
-from datetime import date
+from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE_URL = "https://pickle.tkit.fyi/"
@@ -37,6 +37,25 @@ def esc(value: str) -> str:
 def nice_date(iso: str) -> str:
     y, m, d = (int(part) for part in iso.split("-"))
     return f"{MONTHS[m - 1]} {d}, {y}"
+
+
+def next_drop(data: dict) -> dict:
+    """Next scheduled drop (Match N, date, 18:00 JST) from site.json or derived."""
+    nd = data["site"].get("nextDrop")
+    if nd:
+        mid, dstr, t = nd["match"], nd["date"], nd.get("timeJst", "18:00")
+    else:
+        latest = sorted(data["matches"], key=lambda m: -m["id"])[0]
+        y, mo, dd = (int(x) for x in latest["date"].split("-"))
+        ndate = date(y, mo, dd) + timedelta(days=1)
+        mid, dstr, t = latest["id"] + 1, ndate.isoformat(), "18:00"
+    return {
+        "id": mid,
+        "date": dstr,
+        "time": t,
+        "full": f"Match {mid} · {nice_date(dstr)} · {t} JST",
+        "short": f"Match {mid}",
+    }
 
 
 def load() -> dict:
@@ -275,6 +294,8 @@ def build_html(data: dict) -> str:
     )
 
     card_html = "\n".join(render_match_card(data, m) for m in matches)
+    nd = next_drop(data)
+    roster = " · ".join(f["name"] for f in data["fighters"])
 
     tokens = {
         "{{JSONLD}}": render_jsonld(data),
@@ -282,6 +303,11 @@ def build_html(data: dict) -> str:
         "{{LATEST_MATCH_URL}}": (latest.get("links") or {}).get("youtube", SITE_URL),
         "{{LATEST_MATCH_LABEL}}": f"Match {latest['id']}",
         "{{CHAMPION_NAME}}": esc(champion_name),
+        "{{CHAMPION_COLOR}}": esc(color_of(data, champion["fighter"])),
+        "{{NEXT_DROP_FULL}}": esc(nd["full"]),
+        "{{NEXT_DROP_SHORT}}": esc(nd["short"]),
+        "{{NEXT_DROP_TIME}}": esc(nd["time"]),
+        "{{ROSTER}}": esc(roster),
         "{{CHAMPION_NOTE}}": esc(champion["note"]),
         "{{CHAMPION_WINS}}": str(champion_wins),
         "{{CHAMPION_WINS_S}}": "" if champion_wins == 1 else "s",

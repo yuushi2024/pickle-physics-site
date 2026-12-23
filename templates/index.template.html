@@ -82,8 +82,8 @@
       </div>
       <dl class="hero__stats">
         <div><dt>Matches</dt><dd>{{MATCH_COUNT}}</dd></div>
-        <div><dt>Champion</dt><dd class="is-violet">👑 {{CHAMPION_NAME}}</dd></div>
-        <div><dt>Next drop</dt><dd id="countdown" data-schedule="18:00">—</dd></div>
+        <div><dt>Champion</dt><dd style="color:{{CHAMPION_COLOR}}">👑 {{CHAMPION_NAME}}</dd></div>
+        <div><dt>Next drop</dt><dd id="countdown" data-schedule="{{NEXT_DROP_TIME}}" data-next="{{NEXT_DROP_SHORT}}">{{NEXT_DROP_FULL}}</dd></div>
       </dl>
     </div>
   </section>
@@ -167,7 +167,7 @@
         <dl>
           <div><dt>New match</dt><dd>Daily · 18:00 JST</dd></div>
           <div><dt>Format</dt><dd>Vertical short · physics sim</dd></div>
-          <div><dt>Roster</dt><dd>BLUE · VIOLET · GOLD · MINT</dd></div>
+          <div><dt>Roster</dt><dd>{{ROSTER}}</dd></div>
           <div><dt>Rounds</dt><dd>{{MATCH_COUNT}} so far</dd></div>
         </dl>
         <p class="lab-card__hint">Predictions are open in the comments of every new match.</p>
