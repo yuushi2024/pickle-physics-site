@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "nextDrop": {
-      "match": 17,
-      "date": "2026-12-24",
+      "match": 18,
+      "date": "2026-12-25",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "cyan",
-    "since": "Match 16",
-    "note": "Cyan upsets Gold! Overtakes the lead in the final 2s and edges Mint by +78.2px for 14.89s (10 lead changes, 100 shelf hits)"
+    "fighter": "gold",
+    "since": "Match 17",
+    "note": "Gold upsets Cyan! Overtakes the lead in the final 2s and beats Violet by +137.0px for 14.19s (37 lead changes, 485 gear hits)"
   },
   "fighters": [
     {
@@ -45,10 +45,11 @@
       "id": "gold",
       "name": "GOLD",
       "color": "#ffd600",
-      "wins": 2,
+      "wins": 3,
       "days": [
         6,
-        15
+        15,
+        17
       ]
     },
     {
@@ -75,6 +76,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 17,
+      "day": 17,
+      "date": "2026-12-24",
+      "title": "4-Ball Gear Works",
+      "winner": "gold",
+      "result": "14.19s",
+      "badges": [
+        "New champion",
+        "Upset Cyan"
+      ],
+      "note": "Thirteen spinning toothed gears bat four neon balls through the shaft — Gold overtakes Cyan in the final 2s and beats Violet by +137.0px in 14.19s, with 37 lead changes, 485 gear hits and 132 ball collisions.",
+      "thumb": "assets/img/thumbs/day17.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/b0jsyvfo63k",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7722795398640815380",
+        "instagram": null
+      }
+    },
     {
       "id": 16,
       "day": 16,
