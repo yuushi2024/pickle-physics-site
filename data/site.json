@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "nextDrop": {
-      "match": 18,
-      "date": "2026-12-25",
+      "match": 19,
+      "date": "2026-12-26",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "gold",
-    "since": "Match 17",
-    "note": "Gold upsets Cyan! Overtakes the lead in the final 2s and beats Violet by +137.0px for 14.19s (37 lead changes, 485 gear hits)"
+    "fighter": "mint",
+    "since": "Match 18",
+    "note": "Mint upsets Gold! Overtakes the lead in the final 2s and beats Gold by +53.4px for 14.08s (18 lead changes, 88 bumper hits, 11 portal warps)"
   },
   "fighters": [
     {
@@ -56,11 +56,12 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 3,
+      "wins": 4,
       "days": [
         8,
         9,
-        10
+        10,
+        18
       ]
     },
     {
@@ -77,6 +78,25 @@
   ],
   "matches": [
     {
+      "id": 18,
+      "day": 18,
+      "date": "2026-12-25",
+      "title": "4-Ball Portal Pinball",
+      "winner": "mint",
+      "result": "14.08s",
+      "badges": [
+        "New champion",
+        "Upset Gold"
+      ],
+      "note": "Eighteen pinball bumpers and eight portal rings bat four neon balls down the shaft — Mint overtakes Gold in the final 2s and beats Gold by +53.4px in 14.08s, with 18 lead changes, 88 bumper hits and 11 portal warps.",
+      "thumb": "assets/img/thumbs/day18.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/YdkDFViX6LY",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7723213693751708934",
+        "instagram": "https://www.instagram.com/p/DhXwc1iOCTR/"
+      }
+    },
+    {
       "id": 17,
       "day": 17,
       "date": "2026-12-24",
@@ -87,12 +107,12 @@
         "New champion",
         "Upset Cyan"
       ],
-      "note": "Thirteen spinning toothed gears bat four neon balls through the shaft — Gold overtakes Cyan in the final 2s and beats Violet by +137.0px in 14.19s, with 37 lead changes, 485 gear hits and 132 ball collisions.",
+      "note": "Thirteen spinning toothed gears bat four neon balls through the shaft — Gold overtakes Violet in the final 2s and beats Violet by +137.0px in 14.19s, with 37 lead changes, 485 gear hits and 132 ball collisions.",
       "thumb": "assets/img/thumbs/day17.jpg",
       "links": {
         "youtube": "https://youtube.com/shorts/b0jsyvfo63k",
         "tiktok": "https://www.tiktok.com/@picklephysics/video/7722795398640815380",
-        "instagram": null
+        "instagram": "https://www.instagram.com/p/DhU_5_cuyLm/"
       }
     },
     {
