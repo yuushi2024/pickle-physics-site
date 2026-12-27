@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "nextDrop": {
-      "match": 19,
-      "date": "2026-12-26",
+      "match": 20,
+      "date": "2026-12-28",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "mint",
-    "since": "Match 18",
-    "note": "Mint upsets Gold! Overtakes the lead in the final 2s and beats Gold by +53.4px for 14.08s (18 lead changes, 88 bumper hits, 11 portal warps)"
+    "fighter": "violet",
+    "since": "Match 19",
+    "note": "Violet upsets Mint! Overtakes the lead in the final 2s and beats Gold by +39.1px for 14.92s (11 lead changes, 35 ring entries, 78 collisions)"
   },
   "fighters": [
     {
@@ -31,14 +31,15 @@
       "id": "violet",
       "name": "VIOLET",
       "color": "#b388ff",
-      "wins": 6,
+      "wins": 7,
       "days": [
         3,
         4,
         5,
         7,
         12,
-        14
+        14,
+        19
       ]
     },
     {
@@ -77,6 +78,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 19,
+      "day": 19,
+      "date": "2026-12-27",
+      "title": "4-Ball Gravity Ring",
+      "winner": "violet",
+      "result": "14.92s",
+      "badges": [
+        "New champion",
+        "Upset Mint"
+      ],
+      "note": "Seven anti-gravity rings and a mid-race gravity surge bend four neon balls down the shaft — Violet overtakes Mint in the final 2s and beats Gold by +39.1px in 14.92s, with 11 lead changes, 35 ring entries and 78 ball collisions.",
+      "thumb": "assets/img/thumbs/day19.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/1oWxWqqxLz8",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7723908991864065332",
+        "instagram": "https://www.instagram.com/reel/DhclL5Mu_Kv/"
+      }
+    },
     {
       "id": 18,
       "day": 18,
