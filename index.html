@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pickle Physics — Daily Physics Simulation Battles</title>
-<meta name="description" content="Pickle Physics is a daily short-form physics experiment series. Four neon spheres drop into a new arena every day at 18:00 JST — real rigid-body physics decides the champion. Match archive, standings, and rules.">
+<title>Pickle Physics — Physics Simulation Battles</title>
+<meta name="description" content="Pickle Physics is a short-form physics experiment series — usually daily at 18:00 JST (any skipped day is reported the next day). Four neon spheres drop into a new arena and real rigid-body physics decides the champion. Match archive, standings, and rules.">
 <link rel="canonical" href="https://pickle.tkit.fyi/">
 <meta name="theme-color" content="#070913">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -13,8 +13,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pickle Physics">
-<meta property="og:title" content="Pickle Physics — Daily Physics Simulation Battles">
-<meta property="og:description" content="Four neon spheres. One arena. A new physics match drops every day at 18:00 JST. Meet the champion, watch every match, follow the season.">
+<meta property="og:title" content="Pickle Physics — Physics Simulation Battles">
+<meta property="og:description" content="Four neon spheres. One arena. A new physics match usually drops daily at 18:00 JST (any skipped day is reported the next day). Meet the champion, watch every match, follow the season.">
 <meta property="og:url" content="https://pickle.tkit.fyi/">
 <meta property="og:image" content="https://pickle.tkit.fyi/assets/img/og-pickle-physics.png">
 <meta property="og:image:width" content="1200">
@@ -23,8 +23,8 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pickle Physics — Daily Physics Simulation Battles">
-<meta name="twitter:description" content="Four neon spheres. One arena. A new physics match drops every day at 18:00 JST.">
+<meta name="twitter:title" content="Pickle Physics — Physics Simulation Battles">
+<meta name="twitter:description" content="Four neon spheres. One arena. A new physics match usually drops daily at 18:00 JST (any skip reported next day).">
 <meta name="twitter:image" content="https://pickle.tkit.fyi/assets/img/og-pickle-physics.png">
 
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
@@ -44,7 +44,7 @@
       "@id": "https://pickle.tkit.fyi/#website",
       "url": "https://pickle.tkit.fyi/",
       "name": "Pickle Physics",
-      "description": "Daily short-form physics simulation battles. Four neon spheres, one arena, a new match every day at 18:00 JST.",
+      "description": "Short-form physics simulation battles, usually daily. Four neon spheres, one arena, a new match usually every day at 18:00 JST (any skipped day is reported the next day).",
       "inLanguage": [
         "en",
         "ja"
@@ -314,7 +314,7 @@
   <section class="hero" aria-labelledby="hero-title">
     <canvas class="hero__arena" id="arena" aria-hidden="true"></canvas>
     <div class="hero__inner">
-      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Daily physics simulation battles · 18:00 JST</p>
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Physics simulation battles · usually daily 18:00 JST</p>
       <h1 class="wordmark" id="hero-title">PICKLE<span class="wordmark__b">PHYSICS</span></h1>
       <p class="lede">Four neon spheres. One arena. No scripts — real rigid-body physics decides who takes the crown, and the champion has to survive the next drop.</p>
       <div class="hero__actions">
@@ -332,7 +332,7 @@
   </section>
 
   <div class="ticker" aria-hidden="true">
-    <div class="ticker__track"><span aria-hidden="true"><span>Match 20 · MINT wins in 13.08s</span><span>👑 Champion · MINT</span><span>New match daily · 18:00 JST</span><span>VIOLET · 7 wins</span><span>MINT · 5 wins</span><span>GOLD · 3 wins</span><span>CYAN · 3 wins</span><span>BLUE · 2 wins</span><span>Predictions in the comments</span><span>Vertical · physics only · no cuts</span></span><span aria-hidden="true"><span>Match 20 · MINT wins in 13.08s</span><span>👑 Champion · MINT</span><span>New match daily · 18:00 JST</span><span>VIOLET · 7 wins</span><span>MINT · 5 wins</span><span>GOLD · 3 wins</span><span>CYAN · 3 wins</span><span>BLUE · 2 wins</span><span>Predictions in the comments</span><span>Vertical · physics only · no cuts</span></span></div>
+    <div class="ticker__track"><span aria-hidden="true"><span>Match 20 · MINT wins in 13.08s</span><span>👑 Champion · MINT</span><span>New match usually daily · 18:00 JST</span><span>VIOLET · 7 wins</span><span>MINT · 5 wins</span><span>GOLD · 3 wins</span><span>CYAN · 3 wins</span><span>BLUE · 2 wins</span><span>Predictions in the comments</span><span>Vertical · physics only · no cuts</span></span><span aria-hidden="true"><span>Match 20 · MINT wins in 13.08s</span><span>👑 Champion · MINT</span><span>New match usually daily · 18:00 JST</span><span>VIOLET · 7 wins</span><span>MINT · 5 wins</span><span>GOLD · 3 wins</span><span>CYAN · 3 wins</span><span>BLUE · 2 wins</span><span>Predictions in the comments</span><span>Vertical · physics only · no cuts</span></span></div>
   </div>
 
   <!-- STANDINGS -->
@@ -873,14 +873,14 @@
     </div>
     <div class="about">
       <div class="about__text">
-        <p>Pickle Physics is a daily short-form experiment: drop colored spheres into a fresh arena and let a rigid-body simulation decide the winner. Lanes, territories, shrinking rings — the arena changes, the physics stays honest.</p>
-        <p>One match drops <strong>every day at 18:00 JST</strong>, vertical and under 20 seconds. The winner takes the crown; the next match is the defense. Follow on YouTube, TikTok or Instagram to catch every drop.</p>
-        <p class="about__jp" lang="ja">4色の球が毎回ちがうアリーナに投入され、物理シミュレーションが勝者を決める毎日18:00公開のショート動画シリーズ。勝った色がチャンピオンになり、翌日は防衛戦に挑みます。</p>
+        <p>Pickle Physics is a short-form physics experiment: drop colored spheres into a fresh arena and let a rigid-body simulation decide the winner. Lanes, territories, shrinking rings — the arena changes, the physics stays honest.</p>
+        <p>One match usually drops <strong>daily at 18:00 JST</strong> (any skipped day is reported the next day), vertical and under 20 seconds. The winner takes the crown; the next match is the defense. Follow on YouTube, TikTok or Instagram to catch every drop.</p>
+        <p class="about__jp" lang="ja">4色の球が毎回ちがうアリーナに投入され、物理シミュレーションが勝者を決める、原則毎日18:00 JST公開（お休みした日は翌日報告）のショート動画シリーズ。勝った色がチャンピオンになり、翌日は防衛戦に挑みます。</p>
       </div>
       <aside class="lab-card" aria-label="Broadcast details">
         <p class="lab-card__label">Broadcast</p>
         <dl>
-          <div><dt>New match</dt><dd>Daily · 18:00 JST</dd></div>
+          <div><dt>New match</dt><dd>Usually daily · 18:00 JST</dd></div>
           <div><dt>Format</dt><dd>Vertical short · physics sim</dd></div>
           <div><dt>Roster</dt><dd>BLUE · VIOLET · GOLD · MINT · CYAN</dd></div>
           <div><dt>Rounds</dt><dd>20 so far</dd></div>
@@ -909,7 +909,7 @@
       <img src="/assets/img/icon-192.png" width="28" height="28" alt="" loading="lazy">
       <span>PICKLE PHYSICS</span>
     </div>
-    <p class="footer__line">Physics simulation shorts, one match a day. Rendered, not staged.</p>
+    <p class="footer__line">Physics simulation shorts, usually one match a day (skips reported next day). Rendered, not staged.</p>
     <p class="footer__meta">© <span id="year">2026</span> Pickle Physics · Updated Dec 28, 2026</p>
   </div>
 </footer>

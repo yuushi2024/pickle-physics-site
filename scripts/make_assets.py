@@ -183,13 +183,13 @@ def make_og() -> None:
     sub_font = display_font(28, 500)
     d.text(
         (86, 414),
-        "Daily physics simulation battles.",
+        "Usually daily physics simulation battles.",
         font=sub_font,
         fill=(205, 216, 242),
     )
     d.text(
         (86, 452),
-        "A new match every day at 18:00 JST.",
+        "18:00 JST · skips reported next day",
         font=sub_font,
         fill=(205, 216, 242),
     )
@@ -198,7 +198,7 @@ def make_og() -> None:
     chip = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     cd = ImageDraw.Draw(chip)
     chip_font = mono_font(20)
-    label = "CHAMPION · VIOLET    3 MATCHES"
+    label = "CHAMPION · MINT    5 MATCHES"
     chip_w = cd.textlength(label, font=chip_font)
     cd.rounded_rectangle(
         (84, 506, 84 + chip_w + 44, 560),

@@ -212,7 +212,7 @@ def render_ticker(data: dict) -> str:
         + (f" in {latest['result']}" if latest.get("result") else "")
     )
     items.append(f"👑 Champion · {name_of(data, data['champion']['fighter'])}")
-    items.append("New match daily · 18:00 JST")
+    items.append("New match usually daily · 18:00 JST")
     for fighter in sorted_fighters(data):
         if fighter["wins"]:
             items.append(f"{fighter['name']} · {fighter['wins']} win{'s' if fighter['wins'] != 1 else ''}")
@@ -230,7 +230,7 @@ def render_jsonld(data: dict) -> str:
             "@id": SITE_URL + "#website",
             "url": SITE_URL,
             "name": "Pickle Physics",
-            "description": "Daily short-form physics simulation battles. Four neon spheres, one arena, a new match every day at 18:00 JST.",
+            "description": "Short-form physics simulation battles, usually daily. Four neon spheres, one arena, a new match usually every day at 18:00 JST (any skipped day is reported the next day).",
             "inLanguage": ["en", "ja"],
             "publisher": {"@id": SITE_URL + "#organization"},
         },
@@ -351,7 +351,7 @@ def build_manifest() -> dict:
     return {
         "name": "Pickle Physics",
         "short_name": "PicklePhysics",
-        "description": "Daily physics simulation battles — a new match every day at 18:00 JST.",
+        "description": "Physics simulation battles — a new match usually daily at 18:00 JST (any skip reported next day).",
         "start_url": "/",
         "display": "standalone",
         "background_color": "#070913",

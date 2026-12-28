@@ -1,7 +1,7 @@
 {
   "name": "Pickle Physics",
   "short_name": "PicklePhysics",
-  "description": "Daily physics simulation battles \u2014 a new match every day at 18:00 JST.",
+  "description": "Physics simulation battles \u2014 a new match usually daily at 18:00 JST (any skip reported next day).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#070913",

@@ -1,7 +1,8 @@
 # Pickle Physics — official site
 
-Static site for **Pickle Physics**, the daily physics-simulation short channel
-(YouTube / TikTok / Instagram). Live at **https://pickle.tkit.fyi/**.
+Static site for **Pickle Physics**, the physics-simulation short channel
+(YouTube / TikTok / Instagram) — usually daily 18:00 JST (any skipped day is
+reported the next day). Live at **https://pickle.tkit.fyi/**.
 
 Dark-lab neon look, no framework, no build step on the host: Cloudflare Pages
 serves this repository's root as-is.
