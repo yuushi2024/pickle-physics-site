@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "nextDrop": {
-      "match": 20,
-      "date": "2026-12-28",
+      "match": 21,
+      "date": "2026-12-29",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "violet",
-    "since": "Match 19",
-    "note": "Violet upsets Mint! Overtakes the lead in the final 2s and beats Gold by +39.1px for 14.92s (11 lead changes, 35 ring entries, 78 collisions)"
+    "fighter": "mint",
+    "since": "Match 20",
+    "note": "Mint upsets Violet! Overtakes the lead in the final 2s and beats Violet by +20.5px for 13.08s (15 lead changes, 6 saw blades, 67 blade hits)"
   },
   "fighters": [
     {
@@ -57,12 +57,13 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 4,
+      "wins": 5,
       "days": [
         8,
         9,
         10,
-        18
+        18,
+        20
       ]
     },
     {
@@ -78,6 +79,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 20,
+      "day": 20,
+      "date": "2026-12-28",
+      "title": "4-Ball Saw Mill",
+      "winner": "mint",
+      "result": "13.08s",
+      "badges": [
+        "New champion",
+        "Upset Violet"
+      ],
+      "note": "Six spinning saw blades and a mid-race BLADE STORM hack four neon balls down the shaft — Mint overtakes Violet in the final 2s and beats Violet by +20.5px in 13.08s, with 15 lead changes and 67 blade hits.",
+      "thumb": "assets/img/thumbs/day20.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/EhAmKgEG2xc",
+        "tiktok": "https://www.tiktok.com/@picklephysics/video/7724280592820407572",
+        "instagram": "https://www.instagram.com/reel/DhfKFtCOIW5/"
+      }
+    },
     {
       "id": 19,
       "day": 19,
