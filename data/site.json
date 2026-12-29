@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "nextDrop": {
-      "match": 21,
-      "date": "2026-12-29",
+      "match": 22,
+      "date": "2026-12-30",
       "timeJst": "18:00"
     }
   },
   "champion": {
     "fighter": "mint",
     "since": "Match 20",
-    "note": "Mint upsets Violet! Overtakes the lead in the final 2s and beats Violet by +20.5px for 13.08s (15 lead changes, 6 saw blades, 67 blade hits)"
+    "note": "Mint defends the crown! Overtakes Violet in the final 2s and beats Violet by +77.3px for 14.90s (11 lead changes, 4 wave gates, 63 gate hits)"
   },
   "fighters": [
     {
@@ -57,13 +57,14 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 5,
+      "wins": 6,
       "days": [
         8,
         9,
         10,
         18,
-        20
+        20,
+        21
       ]
     },
     {
@@ -79,6 +80,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 21,
+      "day": 21,
+      "date": "2026-12-29",
+      "title": "4-Ball Wave Tunnel",
+      "winner": "mint",
+      "result": "14.90s",
+      "badges": [
+        "Champion defended",
+        "Final 2s comeback"
+      ],
+      "note": "Four undulating wave gates, two pulse bumpers and a mid-race WAVE SURGE sweep four neon balls down the shaft — Mint overtakes Violet in the final 2s and beats Violet by +77.3px in 14.90s, with 11 lead changes, 63 gate hits and 8 ball collisions.",
+      "thumb": "assets/img/thumbs/day21.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/VSL4BTLmbOI",
+        "tiktok": null,
+        "instagram": "https://www.instagram.com/reel/Dhhuf7Duwp5/"
+      }
+    },
     {
       "id": 20,
       "day": 20,
