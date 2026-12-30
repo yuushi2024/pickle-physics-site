@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "nextDrop": {
-      "match": 22,
-      "date": "2026-12-30",
+      "match": 23,
+      "date": "2026-12-31",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "mint",
-    "since": "Match 20",
-    "note": "Mint defends the crown! Overtakes Violet in the final 2s and beats Violet by +77.3px for 14.90s (11 lead changes, 4 wave gates, 63 gate hits)"
+    "fighter": "cyan",
+    "since": "Match 22",
+    "note": "Cyan upsets Mint! Overtakes the lead in the final 2s and beats Violet by +88.4px for 13.63s (10 lead changes, 6 magnet poles, 77 pole hits)"
   },
   "fighters": [
     {
@@ -71,15 +71,35 @@
       "id": "cyan",
       "name": "CYAN",
       "color": "#18e0ff",
-      "wins": 3,
+      "wins": 4,
       "days": [
         11,
         13,
-        16
+        16,
+        22
       ]
     }
   ],
   "matches": [
+    {
+      "id": 22,
+      "day": 22,
+      "date": "2026-12-30",
+      "title": "4-Ball Magnet Maze",
+      "winner": "cyan",
+      "result": "13.63s",
+      "badges": [
+        "New champion",
+        "Upset Mint"
+      ],
+      "note": "Six chunky magnetic poles and a mid-race POLARITY SURGE sweep four neon balls down the shaft — Cyan overtakes Gold in the final 2s and beats Violet by +88.4px in 13.63s, with 10 lead changes, 77 pole hits and 15 ball collisions.",
+      "thumb": "assets/img/thumbs/day22.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/bX4Oaj5Ao64",
+        "tiktok": null,
+        "instagram": "https://www.instagram.com/reel/DhkdSj7ueFs/"
+      }
+    },
     {
       "id": 21,
       "day": 21,
