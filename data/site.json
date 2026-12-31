@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "nextDrop": {
-      "match": 23,
-      "date": "2026-12-31",
+      "match": 24,
+      "date": "2027-01-01",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "cyan",
-    "since": "Match 22",
-    "note": "Cyan upsets Mint! Overtakes the lead in the final 2s and beats Violet by +88.4px for 13.63s (10 lead changes, 6 magnet poles, 77 pole hits)"
+    "fighter": "mint",
+    "since": "Match 23",
+    "note": "Mint upsets Cyan! Overtakes the lead in the final 2s and beats Violet by +92.8px for 14.93s (22 lead changes, 20 laser beams, 228 beam hits)"
   },
   "fighters": [
     {
@@ -57,14 +57,15 @@
       "id": "mint",
       "name": "MINT",
       "color": "#00ffa3",
-      "wins": 6,
+      "wins": 7,
       "days": [
         8,
         9,
         10,
         18,
         20,
-        21
+        21,
+        23
       ]
     },
     {
@@ -81,6 +82,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 23,
+      "day": 23,
+      "date": "2026-12-31",
+      "title": "4-Ball Laser Grid",
+      "winner": "mint",
+      "result": "14.93s",
+      "badges": [
+        "New champion",
+        "Upset Cyan"
+      ],
+      "note": "Twenty chunky red laser beams — six rows of three lanes plus two vertical gate beams — flicker a warning then fire, throwing any ball they catch back, and a mid-race GRID OVERDRIVE speeds everything up x1.80. Mint overtakes Violet in the final 2s and beats Violet by +92.8px in 14.93s, with 22 lead changes, 228 beam hits and 24 ball collisions.",
+      "thumb": "assets/img/thumbs/day23.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/QVOHXbYq-_g",
+        "tiktok": null,
+        "instagram": "https://www.instagram.com/reel/Dhm4B7QOQfi/"
+      }
+    },
     {
       "id": 22,
       "day": 22,
