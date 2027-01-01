@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "nextDrop": {
-      "match": 24,
-      "date": "2027-01-01",
+      "match": 25,
+      "date": "2027-01-02",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "mint",
-    "since": "Match 23",
-    "note": "Mint upsets Cyan! Overtakes the lead in the final 2s and beats Violet by +92.8px for 14.93s (22 lead changes, 20 laser beams, 228 beam hits)"
+    "fighter": "gold",
+    "since": "Match 24",
+    "note": "Gold holds off Mint for the crown! Beats Mint by +62.2px in 14.32s (20 lead changes, 9 swinging pendulums, 123 pendulum hits, 26 collisions)"
   },
   "fighters": [
     {
@@ -46,11 +46,12 @@
       "id": "gold",
       "name": "GOLD",
       "color": "#ffd600",
-      "wins": 3,
+      "wins": 4,
       "days": [
         6,
         15,
-        17
+        17,
+        24
       ]
     },
     {
@@ -82,6 +83,25 @@
     }
   ],
   "matches": [
+    {
+      "id": 24,
+      "day": 24,
+      "date": "2027-01-01",
+      "title": "4-Ball Pendulum Run",
+      "winner": "gold",
+      "result": "14.32s",
+      "badges": [
+        "New champion",
+        "Upset Mint"
+      ],
+      "note": "Nine out-of-phase swinging pendulums — asymmetric speeds per tier — plus a mid-race SWING SURGE x1.65 stand between four equal-start balls and the goal zone. Gold holds off Mint for the crown by +62.2px in 14.32s, with 20 lead changes, 123 pendulum hits and 26 collisions. Comment ONE before the finish: MINT or FIELD?",
+      "thumb": "assets/img/thumbs/day24.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/lkCAO0Sou5Y",
+        "tiktok": null,
+        "instagram": "https://www.instagram.com/reel/DhpyBfOuXNE/"
+      }
+    },
     {
       "id": 23,
       "day": 23,
