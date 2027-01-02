@@ -4,17 +4,17 @@
     "url": "https://pickle.tkit.fyi/",
     "tagline": "Four neon spheres. One arena. Real physics decides who takes the crown.",
     "publishTimeJst": "18:00",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "nextDrop": {
-      "match": 25,
-      "date": "2027-01-02",
+      "match": 26,
+      "date": "2027-01-03",
       "timeJst": "18:00"
     }
   },
   "champion": {
-    "fighter": "gold",
-    "since": "Match 24",
-    "note": "Gold holds off Mint for the crown! Beats Mint by +62.2px in 14.32s (20 lead changes, 9 swinging pendulums, 123 pendulum hits, 26 collisions)"
+    "fighter": "cyan",
+    "since": "Match 25",
+    "note": "Cyan storms past Gold in the final 2s to take the crown! Beats Violet by +96.4px in 14.63s (18 lead changes, 8 kicker bumpers, 56 bump hits, 31 flipper hits, 12 slingshot hits, 25 collisions)"
   },
   "fighters": [
     {
@@ -73,16 +73,36 @@
       "id": "cyan",
       "name": "CYAN",
       "color": "#18e0ff",
-      "wins": 4,
+      "wins": 5,
       "days": [
         11,
         13,
         16,
-        22
+        22,
+        25
       ]
     }
   ],
   "matches": [
+    {
+      "id": 25,
+      "day": 25,
+      "date": "2027-01-02",
+      "title": "4-Ball Pinball Storm",
+      "winner": "cyan",
+      "result": "14.63s",
+      "badges": [
+        "New champion",
+        "Upset Gold"
+      ],
+      "note": "PINBALL STORM — eight circular kicker bumpers in three tiers, left/right auto flippers and slingshots, plus a mid-race STORM SURGE x1.60 — stand between four equal-start balls and the goal zone. Cyan storms past Gold in the final 2s to take the crown, beating Violet by +96.4px in 14.63s, with 18 lead changes, 56 bump hits, 12 slingshot hits, 31 flipper hits and 25 collisions. Comment ONE before the finish: GOLD or FIELD?",
+      "thumb": "assets/img/thumbs/day25.jpg",
+      "links": {
+        "youtube": "https://youtube.com/shorts/n_9o8qDHmSE",
+        "tiktok": null,
+        "instagram": null
+      }
+    },
     {
       "id": 24,
       "day": 24,
